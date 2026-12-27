@@ -16,3 +16,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
 ## License
 
 Unless a file says otherwise, this project is licensed under the GNU Affero General Public License v3.0. See [LICENSE](LICENSE). Contributions are submitted under the same license.
+
+## Lab submission
+
+- [Exercise 2.1 deliverables](exercise_2_1/README.md)
+- [Written answers and reflection](ANSWERS.md)
