@@ -27,5 +27,5 @@ Unless a file says otherwise, this project is licensed under the GNU Affero Gene
 
 ## Lab submission
 
-- [Exercise 2.1 deliverables](exercise_2_1/README.md)
+- [Exercise 2.1 deliverables](EXERCISE_2_1.md)
 - [Written answers and reflection](ANSWERS.md)
